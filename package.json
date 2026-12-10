@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
-    "@swc/core": "1.16.22",
+    "@swc/core": "1.16.30",
     "@swc/jest": "0.2.39",
     "@tailwindcss/postcss": "4.3.5",
     "@types/jest": "30.0.0",
