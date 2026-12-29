@@ -31,7 +31,7 @@
     "@vercel/otel": "^2.1.2",
     "@vercel/speed-insights": "^2.0.0",
     "cheerio": "^1.2.0",
-    "html-minifier-terser": "^7.2.0",
+    "html-minifier-terser": "^8.0.0",
     "linkify-react": "^4.3.3",
     "linkifyjs": "^4.3.3",
     "luxon": "^3.7.2",
