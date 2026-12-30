@@ -139,7 +139,8 @@ export function buildIcsEvents(games: Game[]): ics.IcsEvent[] {
       `${lb}Tickets: ${g.tickets_url}` +
       `${lb}Broadcasts: ${broadcasters}` +
       `${lb}YouTube: https://www.youtube.com/@thepwhlofficial` +
-      `${lb}${lb}Type: ${g.game_type}` +
+      `${lb}` +
+      (g.game_type ? `${lb}Type: ${g.game_type}` : ``) +
       `${lb}Status: ${g.game_status}`;
 
     if (start < now) {
