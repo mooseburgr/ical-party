@@ -41,7 +41,7 @@
     "react": "^19",
     "react-dom": "^19",
     "sharp": "0.35.6",
-    "ts-ics": "2.4.10",
+    "ts-ics": "3.0.0",
     "winston": "^3.19.0"
   },
   "devDependencies": {
